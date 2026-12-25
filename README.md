@@ -20,3 +20,5 @@
  - Parallax Background & Environment: Created with AI  
  
  - UI Elements & Fonts: Unity Built-in UI / TextMeshPro (LiberationSans)
+
+ - All the codes are created by my own knowledge and by watching tutorials
