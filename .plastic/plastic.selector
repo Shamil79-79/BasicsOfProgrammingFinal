@@ -1,0 +1,4 @@
+repository "BasicsOfProgrammingFinal/BasicsOfProgrammingFinal@18968517124979@cloud"
+  path "/"
+    br "/main"
+    co "/main"
